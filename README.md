@@ -1,2 +1,2 @@
-# c-primary
+# c
 c语言学习
